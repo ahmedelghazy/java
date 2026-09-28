@@ -10,7 +10,7 @@ public class ProbaBoolean {
         //mostra els valors
         System.out.println("Avui es dilluns?\n" + avuiesdilluns);
         System.out.println("avui es festiu?\n" + avuiesfestiu);
-        
+
 
 
 

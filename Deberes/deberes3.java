@@ -1,3 +1,4 @@
+package Deberes;
 import java.util.Scanner;
 public class deberes3 {
     public static void main(String[] args) {

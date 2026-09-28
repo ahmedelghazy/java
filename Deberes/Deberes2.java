@@ -1,3 +1,4 @@
+package Deberes;
 //programa que llegeixi el nom i despres ledad
 
 import java.util.Scanner;

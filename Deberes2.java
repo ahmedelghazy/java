@@ -8,9 +8,9 @@ public class Deberes2 {
         String nom;
         int edad;
         System.out.print("introdueix el teu nom i l'edad");
-        nom = teclat.next();
+        nom = teclat.nextLine(); //lo que fa esque llegeix tota la lina cosa que el next no fa per culpa dels espais
         edad = teclat.nextInt();
-        System.out.println("el teu nom es\n" + nom +  "i tens\n" + edad + "_" + "añs");
+        System.out.println("el teu nom es\n" + nom +  "i tens\n" + edad + " " + "anys");
 
     }
 }

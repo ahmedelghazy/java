@@ -5,16 +5,13 @@ import java.util.Scanner;
 public class Exercici3 {
     public static void main(String[] args) {
         Scanner text = new Scanner(System.in);
-        System.out.println("Posa l'alçada");
-        System.out.println("Ara el amplada");
-        double alçada;
-        double amplada;
-        alçada = text.nextDouble();
-        amplada=text.nextDouble();
-        amplada=text.nextDouble();
-        amplada=text.nextDouble();
-        amplada=text.nextDouble();
-        double perimetre = alçada + amplada + amplada + amplada + amplada;
-        System.out.println(perimetre);
+        System.out.println("Posa l'alçada i despres l'amplada");
+
+        // declaro la variable i llegim el valor alçada i amplada
+        double alçada = text.nextDouble();
+        double amplada=text.nextDouble();
+
+        double perimetre = 2 * (alçada+amplada); // fa el calcul per aconseguir el perimetre
+        System.out.println(perimetre); // mostra el perimentre
     }
 }

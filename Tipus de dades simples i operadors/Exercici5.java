@@ -7,12 +7,11 @@ public class Exercici5 {
     public static void main(String[] args) {
         Scanner text = new Scanner(System.in);
         System.out.println("Programa que conversiona deuro a dolar");
-        System.out.println("Posa alguna cuantitat");
-        double euro;
-        euro = text.nextDouble();
-        double dolar = 1.14;
-        double euro1 = euro * dolar;
-        System.out.println("la convercio es de:" + euro1 + "dolares");
+        System.out.println("Cuants dolars es un euro");
+        double canvidDolar=text.nextDouble();
+        double euro = text.nextDouble();
+        double euro1 = euro * canvidDolar;
+        System.out.println(euro1);
 
     }
 }

@@ -12,11 +12,9 @@ public class Exercici6 {
         System.out.println("Ara el nombre d'unitats comprades:");
         int unitats = text.nextInt(); // legirem les unitats
 
-        double total = preu * unitats;
-        double importIva = total * IVA;
-        double total1 = total + importIva;
+        double resulatat = (unitats * preu) + (unitats * preu) *IVA;
 
-        System.out.println("L'import total amb IVA és de: %.2f" + total + " €");
+        System.out.println("L'import total amb IVA és de:" + resulatat+ " €");
 
     }
 }

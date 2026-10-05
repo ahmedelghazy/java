@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class Exercici11 {
     public static void main(String[] args) {
         Scanner text = new Scanner(System.in);
-        double iva = 0.21;
+        final double IVA = 0.21;
 
         System.out.println("Preu del producte 1:");
         double preu1 = text.nextDouble();
@@ -26,12 +26,12 @@ public class Exercici11 {
         double total3 = preu3 * quantitat3;
 
         double totalSenseIva = total1 + total2 + total3;
-        double totalAmbIva = totalSenseIva + totalSenseIva * iva;
+        double totalAmbIva = totalSenseIva + totalSenseIva * IVA;
 
-        System.out.println ("Producte 1 amb IVA: " + (total1 + total1) * iva);
-        System.out.println("Producte 2 amb IVA: " + (total2 + total2) * iva);
-        System.out.println("Producte 3 amb IVA: " + (total3 + total3) * iva);
-        System.out.println("Total sense IVA: " + totalSenseIva);
+        System.out.println ("\nProducte 1 amb IVA: " + total1* IVA);
+        System.out.println("Producte 2 amb IVA: " + total2 * IVA);
+        System.out.println("Producte 3 amb IVA: " + total3 * IVA);
+        System.out.println("\nTotal sense IVA: " + totalSenseIva);
         System.out.println("Total amb IVA: " + totalAmbIva);
     }
 }

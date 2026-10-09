@@ -1,0 +1,3 @@
+Estructures de control
+
+Execució sequencial - repeteixen molts comps o amb una condicio (if)

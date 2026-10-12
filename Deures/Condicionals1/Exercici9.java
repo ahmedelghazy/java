@@ -6,5 +6,6 @@ public class Exercici9 {
         Scanner text = new Scanner(System.in);
         double anys = text.nextInt();
         final double sou = 40.000;
+        System.out.println("introdueixels anys treballats");
     }
 }

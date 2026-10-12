@@ -8,6 +8,11 @@ public class Exercici8 {
         int preu = text.nextInt(); // li demanem les dades
         final double IMPOST1 = 0.16; //com el impost no cambia fem un final
         final double IMPOST2 = 0.10;
+        if (preu > 15000) { //fem el calcul
+            System.out.println("com es mes de 15000 et toca un 16%" + preu * IMPOST1);
+        }else{
+            System.out.println(preu * IMPOST2);
+        }
 
     }
 }

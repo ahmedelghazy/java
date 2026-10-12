@@ -1,4 +1,3 @@
-package Deures.Condicionals1;
 
 import java.util.Scanner;
 

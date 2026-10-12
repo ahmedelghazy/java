@@ -1,4 +1,4 @@
-package Deures.Condicionals1;
+
 /*rograma que demani un número, i si aquest està entre el número 1 i el número 7, 
 li digui a quin dia de la setmana correspon  */
 import java.util.Scanner;

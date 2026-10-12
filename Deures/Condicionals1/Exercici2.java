@@ -1,4 +1,3 @@
-package Deures.Condicionals1;
 //programa que demani un número i digui si és parell o senar.
 import java.util.Scanner;
 

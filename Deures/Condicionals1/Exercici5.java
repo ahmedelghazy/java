@@ -1,4 +1,4 @@
-package Deures.Condicionals1;
+
 //programa que demani 3 números i els mostri ordenats de major a menor.
 import java.util.Scanner;
 

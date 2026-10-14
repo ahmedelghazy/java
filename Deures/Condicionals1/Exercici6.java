@@ -2,6 +2,7 @@ import java.util.Scanner;
 //programa que demani 3 números i digui si el tercer correspon a la suma del primer i el segon.
 
 public class Exercici6 {
+    
     public static void main(String[] args) {
         Scanner text = new Scanner(System.in);
         System.out.println("Introdueix tres nombres"); 

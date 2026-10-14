@@ -1,0 +1,53 @@
+import java.util.Scanner;
+
+public class Exercici5AmbFuncio {
+
+   // Declara el teclat fora del main per que hi pugui accedir la funció llegirNumero()
+    public static Scanner teclat = new Scanner(System.in);
+
+    public static int llegirNumero(String missatge) {
+           System.out.print(missatge);
+           int numero = teclat.nextInt();
+
+           return numero;
+    }
+
+
+    public static void main(String[] args) {
+     
+        int num1 = llegirNumero("Introdueix el número 1: "); 
+        int num2 = llegirNumero("Introdueix el número 2: ");     
+        int num3 = llegirNumero("Introdueix el número 3: ");
+
+        int gran = num1;
+        int mitja = num2;
+        int petit = num3;
+
+        // Fem les operacions per saber quin es el mes gran
+        if ((num2>num1) && (num2>num3)){
+            gran = num2;
+            if (num1>num3){
+                mitja = num1;
+                petit = num3;
+            } else {
+                mitja = num3;
+                petit = num1;
+            }
+        } else if ((num3>num1) && (num3>num2)){
+            gran = num3;
+            if (num1>num2){
+                mitja = num1;
+                petit = num2;
+            } else {
+                mitja = num2;
+                petit = num1;
+            }
+        }
+
+        System.out.println("El " + gran + " es mes gran que el " + mitja + " i el " + petit);
+        
+
+    }
+
+
+}

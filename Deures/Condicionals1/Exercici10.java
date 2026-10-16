@@ -1,12 +1,20 @@
 import java.util.Scanner;
-
+//programa que demani una nota numèrica i digui a quin rang de nota es troba.
 public class Exercici10 {
-    public static void main(String[] args) {
-        Scanner teclat = new Scanner(System.in);
-        System.out.print("Introdueix una nota: ");
-        double nota = teclat.nextDouble();
+    public static Scanner teclat = new Scanner(System.in);
 
-         if (nota < 5) {
+    public static double llegirNumero(String missatge) { //fem una funcio
+           System.out.print(missatge);
+           int numero = teclat.nextInt();
+
+           return numero;
+    }
+    public static void main(String[] args) {
+
+        double nota = llegirNumero("introdueix la nota"); //introdueix les dades
+
+
+         if (nota < 5) { //fem el calcul
             System.out.println("Insuficient");
         } else if (nota < 6) {
             System.out.println("Suficient");

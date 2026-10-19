@@ -15,7 +15,7 @@ public class Exercici11 {
         int mes = llegirNumero("introdueix el mes");
         int dia = llegirNumero("introdueix el dia");
 
-        if (any < 1965) { //mirem que el any sigui correcte
+        if (any <= 0) { //mirem que el any sigui correcte
             System.out.println("any no valida");
         }
 

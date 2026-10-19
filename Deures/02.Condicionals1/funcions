@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+//si ens diu que la variable pot haber estat inizialitzada posem un valor abans
 public class Exercici5AmbFuncio {
 
    // Declara el teclat fora del main per que hi pugui accedir la funció llegirNumero()

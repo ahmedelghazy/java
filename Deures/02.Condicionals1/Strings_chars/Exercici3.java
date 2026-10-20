@@ -6,7 +6,7 @@ public class Exercici3 {
 
         public static String llegirNumero(String missatge) {
            System.out.print(missatge);
-           String numero = text.next();
+           String numero = text.next().toLowerCase();//fa totes les lletres minuscules
 
            return numero;
     }
@@ -28,3 +28,52 @@ public class Exercici3 {
     }
     }
 }
+      /* Versió amb if 
+            if(lletra=='a' || lletra=='e' || lletra=='i' || lletra == 'o' || letra == 'u') {
+                System.out.println("La lletra és una vocal.");
+            } else {
+                System.out.println("La lletra és una consonant.");
+            }
+        */
+
+        /* Versío amb switch
+        
+            switch(lletra) {
+                case 'a':
+                case 'e':
+                case 'i':
+                case 'o':
+                case 'u':   
+                    System.out.println("La lletra és una vocal.");
+                    break;
+                default:   
+                    System.out.println("La lletra és una consonant.");    
+            }
+        
+            switch(lletra) {
+                case 'a', 'e', 'i', 'o', 'u':   
+                    System.out.println("La lletra és una vocal.");
+                    break;
+                default:   
+                    System.out.println("La lletra és una consonant.");    
+            }
+            
+        */
+
+        /*
+            swicth amb boolean
+
+            boolean esVocal = false;
+
+            switch(lletra) {
+                case 'a', 'e', 'i', 'o', 'u':   
+                    System.out.println("La lletra és una vocal.");
+            }
+            
+            if (esVocal) {
+                System.out.println("La lletra és una vocal.");
+            } else {
+                System.out.println("La lletra és una consonant."); 
+            }
+        */
+//es pot fer amb indexOF

@@ -18,6 +18,13 @@ public class Exercici2 {
         System.out.println(num1 * num2);
     }else if (lletra.equals("d")) {
         System.out.println(num1 / num2);
+        if (num2 == 0) {
+            System.out.println("no es pot dividir per zero");
+        }else{
+            System.out.println(num1 + num2);
+        }
+
     }
+
 }
 }

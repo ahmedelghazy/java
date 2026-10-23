@@ -1,7 +1,7 @@
 import java.util.Scanner;
 //programa que demani 2 números i digui si els dos són parells, o un o els dos són senars.
 public class Exercici1 {
-            public static Scanner teclat = new Scanner(System.in);
+    public static Scanner teclat = new Scanner(System.in);
 
     public static int llegirNumero(String missatge) { //fem una funcio
            System.out.print(missatge);

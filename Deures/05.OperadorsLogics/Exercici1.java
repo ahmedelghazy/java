@@ -12,7 +12,7 @@ public class Exercici1 {
     public static void main(String[] args) {
         int num1 = llegirNumero("Introdueix numero 1");
         int num2 = llegirNumero("introdueix numero2");
-        if (num1%2== 0 && num2%2==0) {
+        if (num1 % 2 == 0 && num2 % 2 == 0) {
             System.out.println("es parell");
         
         }else{

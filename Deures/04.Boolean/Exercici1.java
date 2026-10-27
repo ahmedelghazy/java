@@ -7,7 +7,9 @@ public class Exercici1 {
         Scanner text = new Scanner(System.in);
         System.out.println("introdueix la teva endad");
         int edad = text.nextInt(); //Llegim un número enter
+
         boolean entrar = edad >= 18; // Guardem el resultat de l'expressió booleana
+        
         if (entrar) { //Avaluem la variable booleana
             System.out.println("Pots entrar");
         }else{

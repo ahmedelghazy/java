@@ -18,18 +18,31 @@ public class Exercici3 {
 
          boolean PotsEntrarSensePagar = (estudiant && edad > 18) || (profe && classe); //creem el boolen per veure quins poden entrar
 
-         if (!PotsEntrarSensePagar) { //fem el calcul
+         if (!PotsEntrarSensePagar) { //si es falsa que retorni no pero si es cert que roterni si
             System.out.println("No pots entrar gratuïtament.");
         } else {
-            System.out.println("Sí, pots entrar gratuïtament.");
+            System.out.println("SI pots entrar gratuïtament");
         }
 
-        // Segona estructura amb l'expressió directament
+
+
+
+
+
+
+
+
+
+
+
+
+
+        /* Segona estructura amb l'expressió directament
         if (!((estudiant && edad < 25) || (profe && classe))) {
             System.out.println("No pots entrar gratuïtament.");
         } else {
             System.out.println("Sí, pots entrar gratuïtament.");
         }
-
+*/
     }
 }

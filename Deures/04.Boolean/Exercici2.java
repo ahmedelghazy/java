@@ -17,12 +17,12 @@ public class Exercici2 {
         double temperatura = llegirNumero("Introdueix la temperatura: ");
         double litres = llegirNumero("Introdueix els litres de pluja: ");
 
-        boolean temperatura1 = temperatura > 20 && litres < 2;
-        boolean hora2 = !(hora > 22 || temperatura < 5);
+        boolean temperatura1 = temperatura > 20 && litres < 2; 
+        boolean hora2 = !(hora > 22 || temperatura < 5);//posem excalamacio perque diu a que de ser falas si o si
         boolean hora3 = hora < 21 || (temperatura > 20 && litres < 0.5);
 
-        System.out.println("Fa bon dia per sortir: " + temperatura1);
-        System.out.println("Podem sortir segons l'hora i la temperatura: " + hora2);
-        System.out.println("Podem sortir en bici: " + hora3);
+        System.out.println(temperatura1);
+        System.out.println( hora2);
+        System.out.println( hora3);
     }
 }

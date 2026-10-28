@@ -12,7 +12,7 @@ public class Exercici1 {
            return numero;
     }
     public static void main(String[] args) {
-        System.out.println("-- MENU DEL DIA ---");
+        System.out.println("--- MENU DEL DIA ---");
         System.out.println("1. Pizza");
         System.out.println("2 Hamburgesa");
         System.out.println("3. Amanida");
@@ -22,6 +22,7 @@ public class Exercici1 {
         int num2 = 0;
         int num3 = 0;
         int num4 = 0;
+        //millor si es fa amb switch
 
         if (num1 == 1) {
             System.out.println("has escollit pizza");

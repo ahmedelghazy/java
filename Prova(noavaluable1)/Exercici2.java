@@ -1,5 +1,3 @@
-package Exercicis;
-
 import java.util.Scanner;
 
 public class Exercici2 {

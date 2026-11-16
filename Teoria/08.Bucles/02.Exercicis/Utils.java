@@ -27,6 +27,12 @@ public class Utils {
         return teclat.next();
     }
 
+       //llegir caracters frase
+    public static String llegirfraseString(String missatge) {
+        System.out.print(missatge);
+        return teclat.nextLine();
+    }
+
     // Funcio que borra la pantalla
     public static void borrarPantalla() {
         System.out.print("\033[H\033[2J");
